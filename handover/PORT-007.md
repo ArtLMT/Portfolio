@@ -21,3 +21,5 @@ In the in-app browser at 1440, 375 and 320 CSS px: no horizontal overflow, all i
 - The maker's exact role on FlowerPlus is not stated; the page only says what was built and with what stack.
 - Copy is a draft written in the maker's voice and needs their approval.
 - The design studies in design/ are untouched and now superseded.
+
+Review follow-up: removed the generic process section and its navigation link. Verified all remaining homepage fragment links resolve.

@@ -1,114 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Profolio-first-project</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lê Minh Thành — Portfolio</title>
+  <meta name="description" content="Lê Minh Thành designs and builds websites for individuals and small brands, and makes interactive things of his own.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class="mainbody">
-    <div>
-        <h1 class="introduction">Lê Minh Thành</h1>
-    </div>  
+<a class="skip" href="#work">Skip to work</a>
 
-    <!--Phần này là about me-->
-<!--    <h2 class="title">About me:</h2> -->
-    <div id="AboutMe">
-        <div class="potraitandquote">
-            <div class="p"> <!--Avatar-->
-                <img class="potrait" src="./Images/Profile.jpg" alt="Chân dung LMT">
-            </div>
-            <div class="quote lvl1" >"That move you are scared to make, <br>might be the game changer."</div>
-        </div>    
-        <div class="greeting lvl1">
-            <p>   Greeting!               
-                <br>
-                I’m <span class="bold">Lê Minh Thành</span> (or you can call me <span class="bold">Art</span>), currently pursuing a degree in Information Technology at the  <a class ="greenwich"href="https://greenwich.edu.vn/en/english/" target="_blank">University of Greenwich</a>, with a major of IT department. 
-                    
-                My passion lies in becoming a <span class="bold">Software Engineer</span>, where I can contribute to innovative tech solutions.
-                
-                Welcome to my portfolio, and I’m excited to share my journey with you!
-                <br>
-                Feel free to reach out to me for professional inquiries:
-                <br>
-                Gmail (for work): <a href="mailto:leminhthanh280425@gmail.com">leminhthanh280425@gmail.com</a>
-                <br>
-                Gmail (personal): <a href="mailto:thanhleminh098@gmail.com">thanhleminh098@gmail.com</a>
-            </p>
+<header class="bar">
+  <a href="#top" class="mark" lang="vi">Lê Minh Thành</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#process">Process</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="name">
+    <figure class="portrait">
+      <img src="assets/LMT2.jpg" alt="Portrait of Lê Minh Thành, chin resting on his hand, lit warmly against a dark background" width="1023" height="1280">
+    </figure>
+    <div class="hero-text">
+      <h1 id="name" lang="vi">Lê Minh<br>Thành</h1>
+      <p class="lede">I’m an IT student. I build websites, and lately I’ve been learning how to use AI in my day-to-day work. Below are a few small projects I’m working on.</p>
+      <div class="actions">
+        <a class="btn" href="#work">See the work</a>
+        <a class="link" href="#contact">Start a project <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="work" aria-labelledby="work-title">
+    <div class="section-head">
+      <h2 id="work-title">Selected work</h2>
+      <p>Two projects, in progress and shown as they are.</p>
+    </div>
+
+    <article class="project" aria-labelledby="rom">
+      <div class="project-head">
+        <span class="num">01</span>
+        <h3 id="rom">Room of Memories</h3>
+        <dl class="meta">
+          <div><dt>Type</dt><dd>Independent product</dd></div>
+          <div><dt>Built with</dt><dd>HTML/CSS 3D, vanilla JS</dd></div>
+          <div><dt>Status</dt><dd>In development</dd></div>
+        </dl>
+      </div>
+      <div class="project-body">
+        <figure class="shot main">
+          <img src="assets/room.png" alt="A lit Christmas living room with a tree, fireplace, gifts, a cassette player and a letter addressed to Jamie" loading="lazy">
+        </figure>
+        <div class="side">
+          <p class="pitch">A gift you walk into. The recipient wanders a small Christmas room and opens the memories inside in whatever order they like: a letter, a cassette, a photo album.</p>
+          <ul class="facts">
+            <li>Seven interactive objects</li>
+            <li>No forced path</li>
+            <li>Runs in the browser, no install</li>
+          </ul>
+          <figure class="shot">
+            <img src="assets/album.png" alt="The photo album open on a spread pairing a sunset photo with a short handwritten note" loading="lazy">
+            <figcaption>The album: a photo on one page, the words that go with it on the other.</figcaption>
+          </figure>
         </div>
-    </div>
+      </div>
+    </article>
 
-    <!--Phần liên kết các social link-->
-    <div id="SocialMedia">
-        <h2 class="title">Social media:</h2>
-        <div class="social-link">
-            <a href="https://www.facebook.com/profile.php?id=100023170092419" target="_blank"> 
-                <img class="iconsocial"src="./Images/facebook.svg" alt="facebook">
-            </a>
-            <a href="https://www.instagram.com/zunvn098/" target="_blank">
-                <img class="iconsocial" src="./Images/instagram.svg" alt="instagram">
-            </a>
-            <a href="https://github.com/ArtLMT" target="_blank"> 
-                <img class="iconsocial" src="./Images/vecteezy_github-icon-web-icon-set-icons-collection-simple-vector_6607167.jpg" alt="">
-            </a>
+    <article class="project" aria-labelledby="fp">
+      <div class="project-head">
+        <span class="num">02</span>
+        <h3 id="fp">FlowerPlus</h3>
+        <dl class="meta">
+          <div><dt>Type</dt><dd>Flower shop commerce</dd></div>
+          <div><dt>Built with</dt><dd>Next.js, Spring Boot</dd></div>
+          <div><dt>Role</dt><dd>Personal project · built independently</dd></div>
+          <div><dt>Status</dt><dd>In development</dd></div>
+        </dl>
+      </div>
+      <div class="project-body flip">
+        <figure class="shot main">
+          <img src="assets/shop.webp" alt="The FlowerPlus collection page with filters and bouquet cards showing prices" loading="lazy">
+        </figure>
+        <div class="side">
+          <p class="pitch">An online flower shop where customers can design their own bouquet. They pick a style and the stems, and see the price, including delivery, before they send it to the florist.</p>
+          <ul class="facts">
+            <li>Bouquet builder with a live estimate</li>
+            <li>Catalogue filtered by style and occasion</li>
+            <li>Storefront plus shop management</li>
+          </ul>
+          <figure class="shot">
+            <img src="assets/flowerplus.webp" alt="Bouquet builder: choose an arrangement style and stems while a running estimate updates beside them" loading="lazy">
+            <figcaption>The bouquet builder: pick a style and stems, and the estimate updates as you go.</figcaption>
+          </figure>
         </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="process" class="process" aria-labelledby="process-title">
+    <div class="section-head">
+      <h2 id="process-title">How we’d work</h2>
+      <p>Brand websites, product landing pages and personal web experiences.</p>
     </div>
+    <ol class="steps">
+      <li><span class="num">01</span><h3>Listen</h3><p>We start with who the site is for and what they come to do.</p></li>
+      <li><span class="num">02</span><h3>Prototype</h3><p>I map the content and share a working layout you can click through, not a static mockup.</p></li>
+      <li><span class="num">03</span><h3>Build &amp; test</h3><p>I build the finished site and check it on real phones and desktops before it goes live.</p></li>
+    </ol>
+  </section>
+</main>
 
-    <!--Ghi các academic skill-->
-    <div>  
-        <h2 class="title">Academic skills:</h2> 
-        <p class="lvl1"> I have gained foundational knowledge in the following programming languages and technologies, and I am actively working to deepen my expertise.
-            <br>
-            I am continuously learning and improving my skills to become proficient and apply them effectively in real-world projects.
-        </p>
-        <div class="language">
-            <div class="language">
-                <div class=> 
-                    <h4 class="Academicname lvl1">C++</h4>
-                    <img class="iconskill"width ="100px" height="100px" src="./Images/C++.png" alt="C++" ></i>
-                </div>
-            </div>
-            <div class=>
-                <h4 class="Academicname lvl1">Python</h4>
-                    <img class="iconskill"width ="100px" height="100px" src="./Images/Python.png" alt="Python" ></i>
-
-            </div>
-            <div class=>
-                <h4 class="Academicname lvl1">HTML</h4>
-                    <img class="iconskill"width ="100px" height="100px" src="./Images/HTML.svg" alt="HTML" ></i>
-
-            </div>
-            <div class=>
-                <h4 class="Academicname lvl1">CSS</h4>
-                    <img class="iconskill"width ="100px" height="100px" src="./Images/CSS.svg" alt="CSS" ></i>
-
-            </div>
-            <div class=>
-                <h4 class="Academicname lvl1">SQL</h4>
-                    <img style = "padding-top:15%;"class="iconskill"width ="120px" height="60px" src="./Images/Sql.png" alt="HTML" ></i>
-            </div>
-        </div>
-        <div class="lvl1">
-            <li>C++</li>
-            <li>Python</li>
-            <li>Html, Css (very basic) </li>
-            <li>SQL</li>
-        </div>
-
-        <h2 class="title" >My projects:</h2>
-        <P>Coming soon...</P>
-    </div>
-
-    <!--Hobbies sở thích-->
-    <div id="hobbies" class="hobbiesinfo">
-        <h2 class="title">Hobbies and Interests:</h2>
-        <p class="desc lvl1"> 
-            I have a wide range of hobbies, from those that enhance my studies and work to those that help me unwind. I enjoy collecting items and gathering knowledge, always seeking new ways to learn and grow. Whether it's through coding projects, reading technical books, or exploring new technologies, I love staying curious. In my downtime, I indulge in activities that keep me balanced and refreshed, fueling my creativity and passion for software engineering.
-        </p>
-    </div>
-    </div>
+<footer id="contact" class="contact">
+  <p class="role">Contact</p>
+  <h2>Have something<br>in mind?</h2>
+  <p class="lede">Tell me what you’re making and who it’s for.</p>
+  <a class="email" href="mailto:[your-email@example.com]">[your-email@example.com]</a>
+  <div class="foot">
+    <span lang="vi">© 2026 Lê Minh Thành</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
 </body>
 </html>

@@ -15,3 +15,5 @@ STORY: See the work, understand what can be commissioned, learn how a project st
 FIRST VIEWPORT: Compact name/navigation, two-column opening with oversized headline and a cropped Room of Memories image; FlowerPlus overlaps the image as a second real artifact. Work follows directly below.
 FORM: Artifact-led portfolio; seed: none (unavailable). Impeccable engine could not run, so automated direction selection is not claimed. Code-led local draft for review.
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+
+Current direction and handover superseding PORT-001: handover/PORT-002.md. Paired project stories and a compact maker introduction.

@@ -3,43 +3,126 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>[Your Name] · Independent web designer & developer</title>
+  <title>Lê Minh Thành — Web designer &amp; developer</title>
+  <meta name="description" content="Lê Minh Thành designs and builds websites for individuals and small brands, and makes interactive things of his own.">
   <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
-<a class="skip" href="#work">Skip to projects</a>
-<header>
-  <a href="#top" class="name">[Your Name]</a>
-  <nav aria-label="Main"><a href="#work">Selected work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="bar">
+  <a href="#top" class="mark" lang="vi">Lê Minh Thành</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#process">Process</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
-<main>
-  <section class="intro">
-    <h1>Independent<br><i>web maker.</i></h1>
-    <p>I design and build websites for individuals and small brands. My work starts with what someone comes to do — choose a bouquet, open a letter, revisit a memory.</p>
+
+<main id="top">
+  <section class="hero" aria-labelledby="name">
+    <figure class="portrait">
+      <img src="assets/LMT2.jpg" alt="Portrait of Lê Minh Thành, chin resting on his hand, lit warmly against a dark background" width="1023" height="1280">
+    </figure>
+    <div class="hero-text">
+      <p class="role">Web designer &amp; developer</p>
+      <h1 id="name" lang="vi">Lê Minh<br>Thành</h1>
+      <p class="lede">I design and build websites for individuals and small brands. On the side, I make small interactive things of my own, like a Christmas room you can walk into.</p>
+      <div class="actions">
+        <a class="btn" href="#work">See the work</a>
+        <a class="link" href="#contact">Start a project <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
   </section>
-  <section id="work" aria-label="Selected work">
-    <article class="piece memory">
-      <div class="label"><span>Independent product</span><span>Interactive keepsake</span></div>
-      <h2>Room of<br><i>Memories</i></h2>
-      <p>A Christmas gift you enter. The recipient can wander between objects and decide which memory to open first.</p>
-      <details>
-        <summary><span class="closed">Open the photo album</span><span class="opened">Close the photo album</span></summary>
-        <figure><img src="assets/album.png" alt="An open album pairing a photograph of the sea with a personal letter"><figcaption>One spread holds a photograph and the words that give it meaning. Close the album and the room is yours to explore again.</figcaption></figure>
-      </details>
+
+  <section id="work" class="work" aria-labelledby="work-title">
+    <div class="section-head">
+      <h2 id="work-title">Selected work</h2>
+      <p>Two projects, in progress and shown as they are.</p>
+    </div>
+
+    <article class="project" aria-labelledby="rom">
+      <div class="project-head">
+        <span class="num">01</span>
+        <h3 id="rom">Room of Memories</h3>
+        <dl class="meta">
+          <div><dt>Type</dt><dd>Independent product</dd></div>
+          <div><dt>Built with</dt><dd>HTML/CSS 3D, vanilla JS</dd></div>
+          <div><dt>Status</dt><dd>In development</dd></div>
+        </dl>
+      </div>
+      <div class="project-body">
+        <figure class="shot main">
+          <img src="assets/room.png" alt="A lit Christmas living room with a tree, fireplace, gifts, a cassette player and a letter addressed to Jamie" loading="lazy">
+        </figure>
+        <div class="side">
+          <p class="pitch">A gift you walk into. The recipient wanders a small Christmas room and opens the memories inside in whatever order they like: a letter, a cassette, a photo album.</p>
+          <ul class="facts">
+            <li>Seven interactive objects</li>
+            <li>No forced path</li>
+            <li>Runs in the browser, no install</li>
+          </ul>
+          <figure class="shot">
+            <img src="assets/album.png" alt="The photo album open on a spread pairing a sunset photo with a short handwritten note" loading="lazy">
+            <figcaption>The album: a photo on one page, the words that go with it on the other.</figcaption>
+          </figure>
+        </div>
+      </div>
     </article>
-    <article class="piece flower">
-      <div class="label"><span>Flower commerce</span><span>Customer &amp; shop tools</span></div>
-      <div class="floral-cover"><img src="assets/florist.webp" alt="A florist arranging pink flowers by hand at a workbench"><h2>Flower<i>Plus</i></h2></div>
-      <p>A bouquet starts stem by stem. FlowerPlus carries those choices from a customer’s first arrangement through to the florist preparing the order.</p>
-      <details>
-        <summary><span class="closed">See how an order begins</span><span class="opened">Close the order view</span></summary>
-        <figure><img src="assets/flowerplus.webp" alt="Bouquet builder showing arrangement choices and an itemized estimate"><figcaption>Choosing the flowers and quantities produces an estimate. If a stem is unavailable, the shop can propose a change for the customer to review.</figcaption></figure>
-      </details>
+
+    <article class="project" aria-labelledby="fp">
+      <div class="project-head">
+        <span class="num">02</span>
+        <h3 id="fp">FlowerPlus</h3>
+        <dl class="meta">
+          <div><dt>Type</dt><dd>Flower shop commerce</dd></div>
+          <div><dt>Built with</dt><dd>Next.js, Spring Boot</dd></div>
+          <div><dt>Status</dt><dd>In development</dd></div>
+        </dl>
+      </div>
+      <div class="project-body flip">
+        <figure class="shot main">
+          <img src="assets/shop.webp" alt="The FlowerPlus collection page with filters and bouquet cards showing prices" loading="lazy">
+        </figure>
+        <div class="side">
+          <p class="pitch">An online flower shop where customers can design their own bouquet. They pick a style and the stems, and see the price, including delivery, before they send it to the florist.</p>
+          <ul class="facts">
+            <li>Bouquet builder with a live estimate</li>
+            <li>Catalogue filtered by style and occasion</li>
+            <li>Storefront plus shop management</li>
+          </ul>
+          <figure class="shot">
+            <img src="assets/flowerplus.webp" alt="Bouquet builder: choose an arrangement style and stems while a running estimate updates beside them" loading="lazy">
+            <figcaption>The bouquet builder: pick a style and stems, and the estimate updates as you go.</figcaption>
+          </figure>
+        </div>
+      </div>
     </article>
   </section>
-  <section id="about" class="about"><h2>Working together</h2><div><p>I’m [Your Name]. I make brand websites, product landing pages and personal web experiences.</p><p>We start with the people you want to reach. I map the content and interactions, share a working layout for review, then build and test the finished site.</p></div></section>
+
+  <section id="process" class="process" aria-labelledby="process-title">
+    <div class="section-head">
+      <h2 id="process-title">How we’d work</h2>
+      <p>Brand websites, product landing pages and personal web experiences.</p>
+    </div>
+    <ol class="steps">
+      <li><span class="num">01</span><h3>Listen</h3><p>We start with who the site is for and what they come to do.</p></li>
+      <li><span class="num">02</span><h3>Prototype</h3><p>I map the content and share a working layout you can click through, not a static mockup.</p></li>
+      <li><span class="num">03</span><h3>Build &amp; test</h3><p>I build the finished site and check it on real phones and desktops before it goes live.</p></li>
+    </ol>
+  </section>
 </main>
-<footer id="contact"><h2>Tell me about<br><i>your project.</i></h2><div><p>What do you have in mind, and who is it for?</p><strong>[your-email@example.com]</strong></div><a href="#top">Back to top</a></footer>
+
+<footer id="contact" class="contact">
+  <p class="role">Contact</p>
+  <h2>Have something<br>in mind?</h2>
+  <p class="lede">Tell me what you’re making and who it’s for.</p>
+  <a class="email" href="mailto:[your-email@example.com]">[your-email@example.com]</a>
+  <div class="foot">
+    <span lang="vi">© 2026 Lê Minh Thành</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
 </body>
 </html>

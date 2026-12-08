@@ -6,7 +6,7 @@ Entry: index.html. Buildless HTML/CSS, native details disclosures. Open directly
 
 Sources: FlowerPlus landing-page screenshots (builder and shop); Room of Memories handover screenshots ROM-011 and ROM-022. These are historical development captures, not claims of current acceptance. Source projects are read-only in this task.
 
-Current handover: handover/PORT-001.md.
+First handover: handover/PORT-001.md.
 
 ## Direction contract
 THESIS: Let two real works introduce the maker; visitors move from evidence to a commission enquiry.
@@ -16,4 +16,4 @@ FIRST VIEWPORT: Compact name/navigation, two-column opening with oversized headl
 FORM: Artifact-led portfolio; seed: none (unavailable). Impeccable engine could not run, so automated direction selection is not claimed. Code-led local draft for review.
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 
-Current direction and handover superseding PORT-001: handover/PORT-002.md. Paired project stories and a compact maker introduction.
+Current handover: handover/PORT-007.md (homepage rebuilt with real name and portrait; dark, photo-led; see DESIGN.md). The direction contract above is historical.

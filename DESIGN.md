@@ -14,7 +14,8 @@ Dark, warm, photo-led. The maker's portrait (`assets/LMT2.jpg`, low-key light on
 1. Sticky bar: name and nav.
 2. Hero: name as the headline, one-paragraph intro, primary button + text link; portrait on the right (top on phones) with a masked fade.
 3. Selected work: one block per real project. Number, title, Type / Built with / Status, a large screenshot, and a side column with pitch, three facts and a second screenshot. The second project mirrors the layout.
-4. Contact: large prompt and email.
+4. How we'd work: three steps.
+5. Contact: large prompt and email.
 
 Only real projects are listed. No sample entries.
 

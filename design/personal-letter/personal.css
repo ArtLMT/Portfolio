@@ -1,0 +1,39 @@
+.personal-opening {
+  max-width: 1600px;
+  margin-inline: auto;
+  padding: clamp(32px, 4vw, 64px) clamp(20px, 6vw, 100px) clamp(40px, 5vw, 72px);
+}
+.greeting {
+  margin-inline-start: .2rem;
+  color: #70341f;
+  font: italic 400 clamp(1.7rem, 3.2vw, 3.4rem)/1.1 "EB Garamond", Georgia, serif;
+}
+#maker-name {
+  width: fit-content;
+  font-size: clamp(4.2rem, 14vw, 13.2rem);
+  line-height: .95;
+  letter-spacing: -.04em;
+}
+#maker-name em { font-weight: 400; }
+.personal-note {
+  display: grid;
+  grid-template-columns: minmax(13rem, 1fr) minmax(0, 2fr);
+  gap: clamp(20px, 6vw, 100px);
+  align-items: start;
+  border-top: 1px solid #a48f77;
+  padding-block-start: 20px;
+  margin-block-start: 28px;
+}
+.occupation { font-size: .96rem; }
+.first-person {
+  max-width: 37ch;
+  text-wrap: pretty;
+  font: 400 clamp(1.55rem, 2.5vw, 2.65rem)/1.2 "EB Garamond", Georgia, serif;
+}
+@media (max-width: 700px) {
+  .personal-note { grid-template-columns: 1fr; gap: 16px; padding-top: 16px; margin-top: 22px; }
+  .occupation br { display: none; }
+  .occupation br::after { content: " "; }
+  .occupation { font-size: .88rem; }
+  #maker-name { font-size: clamp(3.7rem, 15vw, 6.4rem); }
+}

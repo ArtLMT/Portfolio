@@ -33,6 +33,7 @@ At 1000px or narrower, projects stack and the side column splits into text and i
 
 ## Raster provenance
 - LMT2.jpg: supplied by the maker.
+- og-card.png: link-preview card (1200×630), rendered from tools/og-card.html with headless Chrome. Uses LMT2.jpg and the page's own type and colours.
 - rom-room.jpg, rom-letter.jpg: copied from room-of-memories-landing/assets/screenshots/room-overview.jpg and letter.jpg, captured from the finished Room of Memories app at commit 2528888 (see that folder's capture.json).
 - rom-room-dark.jpg, rom-room.jpg: captured for this page from Room of Memories at commit 2528888 (clean tree) with a copy of room-of-memories-landing/tests/capture-room.mjs: 1500×950 headless Edge, clip 1500×860, before and after the real tree and fireplace controls. The source project was not changed.
 - fp-builder.webp: FlowerPlus report capture screenshots-2026-11-26-v2/02-custom-builder.png (2880×1800) resized to 1600×1000.

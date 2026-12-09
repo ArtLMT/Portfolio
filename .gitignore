@@ -1,0 +1,10 @@
+# Working notes and design studies stay local; this repo is the public site.
+handover/
+design/
+DESIGN.md
+PRODUCT.md
+PROJECT.md
+AGENTS.md
+CLAUDE.md
+.claude/
+assets/fonts/archivo/

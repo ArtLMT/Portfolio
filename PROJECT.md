@@ -8,7 +8,7 @@ Sources: FlowerPlus landing-page screenshots (builder and shop); Room of Memorie
 
 First handover: handover/PORT-001.md.
 
-Current handover: handover/PORT-008.md (better project images, Room of Memories finished, links). Previous: PORT-007 (homepage rebuilt with real name and portrait).
+Current handover: handover/PORT-009.md (FlowerPlus images, lights-on detail, real process). Previous: PORT-008, PORT-007.
 
 ## Design brief (decided 2026-12-09)
 The homepage on `main` (PORT-007) is the base. Work refines it; do not start new whole-page directions. The studies in `design/` (one-sheet, poster-credits, needs-first, film, quest-log, blueprint) were rejected: they were built only to avoid bythang.com, replaced the maker with a theme, and lost main's strengths.

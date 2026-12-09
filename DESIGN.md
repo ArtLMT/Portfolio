@@ -1,6 +1,6 @@
 # Design notes
 
-Current as of PORT-009. This file describes what `index.html` and `style.css` actually do.
+Current as of PORT-010. This file describes what `index.html` and `style.css` actually do.
 
 ## Direction
 Dark, warm, photo-led. The maker's portrait (`assets/LMT2.jpg`, low-key light on black) sets the mood: the page background matches the photo's black so the portrait fades into the page. Product screens are the visual evidence of the work and are shown large without any click.
@@ -13,8 +13,8 @@ Dark, warm, photo-led. The maker's portrait (`assets/LMT2.jpg`, low-key light on
 ## Structure
 1. Sticky bar: name and nav.
 2. Hero: name as the headline, the maker's own one-paragraph intro, an "Open to" line, primary button + text link; portrait on the right (top on phones) with a masked fade.
-3. Selected work: one block per real project. Number, title, Type / Built with / Status, a large screenshot, and a side column with pitch, three facts, a link or availability note, and a second screenshot. The second project mirrors the layout.
-4. How I work: the maker's real loop in four steps (what done looks like, AI agent pass, browser check, short note). It claims browser checks at desktop and phone sizes, not tests on physical phones.
+3. Selected work: one block per real project. Number, title, Type / Built with / Status, a large screenshot, and a side column with pitch, three facts, and a second screenshot (project links will be added by the maker). The second project mirrors the layout.
+4. How I work: the maker's real loop, taken from their own sessions and notes: research first, write it down (decision, reason, what done looks like), build (AI agents do the first pass), test against the note.
 5. Contact: large prompt, one honest line, and email.
 
 Only real projects are listed. No sample entries.
@@ -27,8 +27,8 @@ At 1000px or narrower, projects stack and the side column splits into text and i
 - Signature detail (the only one): the Room of Memories main image starts as the real capture with the tree lights and fire off, and the lights come on once (1.6s crossfade to the lit capture) when it is 60% in view. Under reduced motion it switches without a fade; without JavaScript only the lit image shows.
 
 ## Project images (PORT-009)
-- Room of Memories (finished): finished room, dark then lit (see Motion), shown whole; the letter close-up beside it. "Source on GitHub" link.
-- FlowerPlus (in development, not public): the full bouquet builder page with the app header as the main image; beside it the shop's proposal cropped to the price change. A plain note says it runs locally and a demo can be shown on a call.
+- Room of Memories (finished): finished room, dark then lit (see Motion), shown whole; the letter close-up beside it. No source link: the repository is private.
+- FlowerPlus (in development, not public): the full bouquet builder page with the app header as the main image; beside it the shop's proposal cropped to the price change.
 - `.shot.main.whole` shows a main image at its own aspect ratio.
 
 ## Raster provenance

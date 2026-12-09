@@ -1,0 +1,15 @@
+# Search engines and link previews are welcome.
+User-agent: *
+Disallow: /tools/
+
+# AI training crawlers are not.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: meta-externalagent
+Disallow: /
+
+Sitemap: https://artlmt.com/sitemap.xml

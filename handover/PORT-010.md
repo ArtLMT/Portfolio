@@ -19,5 +19,5 @@ The user said the Room of Memories source is private, so the page should not lin
 In the in-app browser at 1440, 1024 and 375 CSS px: no horizontal overflow, and no `.links` elements remain.
 
 ## Open items
-- The maker adds the project links (a Room of Memories Vercel deployment session exists; its URL is not on the page).
+- Room of Memories now links to its live site, https://room.artlmt.com (checked: it loads). FlowerPlus has no public link yet.
 - The maker approves the Process wording.

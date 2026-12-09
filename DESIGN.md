@@ -27,7 +27,7 @@ At 1000px or narrower, projects stack and the side column splits into text and i
 - Signature detail (the only one): the Room of Memories main image starts as the real capture with the tree lights and fire off, and the lights come on once (1.6s crossfade to the lit capture) when it is 60% in view. Under reduced motion it switches without a fade; without JavaScript only the lit image shows.
 
 ## Project images (PORT-009)
-- Room of Memories (finished): finished room, dark then lit (see Motion), shown whole; the letter close-up beside it. No source link: the repository is private.
+- Room of Memories (finished): finished room, dark then lit (see Motion), shown whole; the letter close-up beside it. Links to the live room at https://room.artlmt.com ("Walk into the room"). No source link: the repository is private.
 - FlowerPlus (in development, not public): the full bouquet builder page with the app header as the main image; beside it the shop's proposal cropped to the price change.
 - `.shot.main.whole` shows a main image at its own aspect ratio.
 

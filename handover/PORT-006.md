@@ -1,2 +1,0 @@
-# PORT-006 — Personal introduction
-Separate review concept under design/personal-letter. The introduction uses the maker's name as a masthead and draft first-person copy derived from their freelance and independent-product goals. The existing six-project gallery follows. Personal motivation and final language await the maker's input. Desktop and mobile images exported. All six selections keyboard-tested at 1440, 390 and 320 CSS pixels with no horizontal overflow.

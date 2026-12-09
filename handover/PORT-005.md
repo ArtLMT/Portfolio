@@ -1,4 +1,0 @@
-# PORT-005 — Introduction and project viewer
-Design review only. The separate maker-edition study uses first-person examples as direct entry points to two real projects. Four sample entries exercise six-position navigation. Cassette and flower cover is generated concept artwork; the album and builder images are real development captures.
-Studied Lynn Fisher and Jhey Tompkins at desktop and phone widths alongside the prior By Thang study. Fisher's title and contents-page composition holds across sizes. Tompkins connects claims in the introduction to concrete work. Applied the latter through inline project selection.
-Edge at 1440, 390 and 320: all six keyboard selections produced a single visible spread, the introductory bouquet link opened FlowerPlus, images loaded and no horizontal overflow occurred.

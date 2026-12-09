@@ -25,8 +25,14 @@ At 1000px or narrower, projects stack and the side column splits into text and i
 ## Motion
 Short fade/rise on hero load only, disabled under `prefers-reduced-motion`.
 
+## Project images (PORT-008)
+- Room of Memories (finished): the finished lit room as the main image, shown whole; the letter close-up beside it. "Source on GitHub" link.
+- FlowerPlus (in development, not public): the bouquet builder as the main image, shown whole so the running total is visible; a phone product page cropped to the price beside it. A plain note says it runs locally and a demo can be shown on a call.
+- `.shot.main.whole` shows a main image at its own aspect ratio; `.shot.phone` crops a tall phone capture from the top.
+- Below 1180px the Type/Built with/Status row sits under the project title (it overflowed at 1024px before).
+
 ## Raster provenance
 - LMT2.jpg: supplied by the maker.
-- room.png: Room of Memories/handover/ROM-011-laptop-lit.png. album.png: ROM-022-after.png.
-- flowerplus.webp, shop.webp: FlowerPlus/landing-page/assets/screens.
-- florist.webp is no longer used on the homepage (kept for the design studies).
+- rom-room.jpg, rom-letter.jpg: copied from room-of-memories-landing/assets/screenshots/room-overview.jpg and letter.jpg, captured from the finished Room of Memories app at commit 2528888 (see that folder's capture.json).
+- flowerplus.webp (builder), fp-mobile.webp: FlowerPlus/landing-page/assets/screens/builder.webp and mobile.webp.
+- room.png, album.png, shop.webp, florist.webp are no longer used on the homepage (kept for the design studies).
